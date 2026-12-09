@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>iDevMight29K Blog — AI, Security, Cyber Etiquette &amp; Tech for All</title>
+  <link>https://idevmight29kblog.vercel.app/</link>
+  <description>Official journal of iDevMight29K: hackathon trails, AI engineering, networking, mobile apps, digital awareness, and cyber etiquette.</description>
+  <language>en</language>
+  <item>
+    <title>Why We Built iDevMight29K: Leaving a Permanent Digital Trail</title>
+    <link>https://idevmight29kblog.vercel.app/posts/why-we-built-idevmight29k/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/why-we-built-idevmight29k/</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Tech for All</category>
+    <description>Too many brilliant hackathon prototypes and community ideas disappear the day after demo day. Here is how our MPAS innovation foundation is changing that. — By Mphathisi Ndlovu</description>
+  </item>
+  <item>
+    <title>Cyber Etiquette &amp; Digital Awareness for Zimbabwe&#039;s Next Generation</title>
+    <link>https://idevmight29kblog.vercel.app/posts/cyber-etiquette-and-digital-awareness/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/cyber-etiquette-and-digital-awareness/</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Cyber Etiquette</category>
+    <description>Technology adoption is accelerating fast — building safe habits, verification instincts, and respectful digital spaces matters as much as writing code. — By Vongai Mukwakwambi</description>
+  </item>
+  <item>
+    <title>From Hackathon Sprint to Scalable Local Infrastructure</title>
+    <link>https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    <category>AI &amp; Product</category>
+    <description>How product discipline, user feedback, and lightweight architecture turn 48-hour prototypes into tools communities rely on and pay for. — By Siyabonga P. Khumalo</description>
+  </item>
+</channel>
+</rss>

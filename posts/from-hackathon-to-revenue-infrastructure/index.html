@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Hackathon Sprint to Scalable Local Infrastructure — iDevMight29K Blog</title>
+  <meta name="description" content="How product discipline, user feedback, and lightweight architecture turn 48-hour prototypes into tools communities rely on and pay for." />
+  <meta name="keywords" content="iDevMight29K, MPAS, Zimbabwe innovation foundation, Mphathisi Ndlovu, Siyabonga Khumalo, Vongai Mukwakwambi, AI Zimbabwe, Cyber Etiquette, Tech for All, ZimKnows, EXORNET, mBoard" />
+  <meta name="author" content="iDevMight29K under MPAS" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/" />
+  <meta name="theme-color" content="#059669" />
+
+  <!-- Open Graph / Social Previews (WhatsApp, LinkedIn, Facebook, X) -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="iDevMight29K — MPAS" />
+  <meta property="og:title" content="From Hackathon Sprint to Scalable Local Infrastructure — iDevMight29K Blog" />
+  <meta property="og:description" content="How product discipline, user feedback, and lightweight architecture turn 48-hour prototypes into tools communities rely on and pay for." />
+  <meta property="og:url" content="https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/" />
+  <meta property="og:image" content="https://idevmight29kblog.vercel.app/assets/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@idevmight29k" />
+  <meta name="twitter:title" content="From Hackathon Sprint to Scalable Local Infrastructure — iDevMight29K Blog" />
+  <meta name="twitter:description" content="How product discipline, user feedback, and lightweight architecture turn 48-hour prototypes into tools communities rely on and pay for." />
+  <meta name="twitter:image" content="https://idevmight29kblog.vercel.app/assets/og-card.png" />
+
+  <link rel="icon" type="image/svg+xml" href="../../assets/logo.svg" />
+
+  <!-- Fast, non-blocking Google Fonts with clean system fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Zero-FOUC Light/Dark initializer (defaults to clean Light Editorial!) -->
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('idevmight29k_theme');
+        if (t === 'dark') document.documentElement.classList.add('dark');
+      } catch(e) {}
+    })();
+  </script>
+
+  <!-- Pre-compiled minified Tailwind CSS (~14 KB, zero runtime compiler!) -->
+  <link rel="stylesheet" href="../../assets/site.css" />
+
+  <!-- Interconnected Schema.org Knowledge Graph -->
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://idevmight29k.vercel.app/#organization",
+            "name": "iDevMight29K",
+            "description": "An innovation foundation under MPAS building resilient systems, scaling revenue infrastructure, overcoming walls, and turning community-driven engineering into lasting impact.",
+            "url": "https://idevmight29k.vercel.app",
+            "logo": "https://idevmight29k.vercel.app/assets/logo.svg",
+            "email": "hello@idevmight29k.org",
+            "foundingDate": "2026",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "MPAS"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Bulawayo",
+                "addressCountry": "ZW"
+            },
+            "sameAs": [
+                "https://www.linkedin.com/in/idevmight29k",
+                "https://x.com/idevmight29k",
+                "https://www.tiktok.com/@idevmight29k",
+                "https://www.instagram.com/idevmight29k",
+                "https://www.facebook.com/idevmight29k",
+                "https://idevmight29kblog.vercel.app"
+            ],
+            "member": [
+                {
+                    "@id": "https://mphathisi.vercel.app/#person"
+                },
+                {
+                    "@id": "https://siya.vercel.app/#person"
+                },
+                {
+                    "@id": "https://vongai.vercel.app/#person"
+                }
+            ]
+        },
+        {
+            "@type": "Blog",
+            "@id": "https://idevmight29kblog.vercel.app/#website",
+            "name": "iDevMight29K Blog — AI, Security, Cyber Etiquette & Tech for All",
+            "description": "Official journal of iDevMight29K: hackathon trails, AI engineering, networking, mobile apps, digital awareness, and cyber etiquette.",
+            "url": "https://idevmight29kblog.vercel.app/",
+            "publisher": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "inLanguage": "en"
+        },
+        {
+            "@type": "Person",
+            "@id": "https://mphathisi.vercel.app/#person",
+            "name": "Mphathisi Ndlovu",
+            "alternateName": "Mphatic",
+            "jobTitle": "Team Lead",
+            "description": "Leads engineering direction and systems architecture at iDevMight29K under MPAS — turning hackathon breakthroughs into resilient, low-footprint software and scalable local infrastructure.",
+            "url": "https://mphathisi.vercel.app",
+            "worksFor": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "affiliation": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "knowsAbout": [
+                "AI Systems",
+                "Networking",
+                "Linux & Embedded",
+                "Full-Stack Architecture"
+            ]
+        },
+        {
+            "@type": "Person",
+            "@id": "https://siya.vercel.app/#person",
+            "name": "Siyabonga P. Khumalo",
+            "alternateName": "Siya",
+            "jobTitle": "Product Manager",
+            "description": "Shapes product roadmaps, user experience, and commercialization strategy at iDevMight29K under MPAS — translating community pain points into sustainable digital products that earn recognition and scale.",
+            "url": "https://siya.vercel.app",
+            "worksFor": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "affiliation": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "knowsAbout": [
+                "Product Strategy",
+                "Mobile Experiences",
+                "Revenue Scaling",
+                "Community Growth"
+            ]
+        },
+        {
+            "@type": "Person",
+            "@id": "https://vongai.vercel.app/#person",
+            "name": "Vongai Mukwakwambi",
+            "alternateName": "Vongai",
+            "jobTitle": "Research Lead",
+            "description": "Directs technical research, security awareness, and knowledge dissemination at iDevMight29K under MPAS — ensuring every system is backed by evidence, ethical design, and community digital literacy.",
+            "url": "https://vongai.vercel.app",
+            "worksFor": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "affiliation": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "knowsAbout": [
+                "Applied Research",
+                "Cyber Security",
+                "Cyber Etiquette",
+                "Knowledge Systems"
+            ]
+        },
+        {
+            "@type": "BlogPosting",
+            "@id": "https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/#article",
+            "headline": "From Hackathon Sprint to Scalable Local Infrastructure",
+            "description": "How product discipline, user feedback, and lightweight architecture turn 48-hour prototypes into tools communities rely on and pay for.",
+            "datePublished": "2026-12-09",
+            "dateModified": "2026-12-09",
+            "articleSection": "AI & Product",
+            "url": "https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/",
+            "mainEntityOfPage": "https://idevmight29kblog.vercel.app/posts/from-hackathon-to-revenue-infrastructure/",
+            "image": "https://idevmight29kblog.vercel.app/assets/og-card.png",
+            "author": {
+                "@id": "https://siya.vercel.app/#person"
+            },
+            "publisher": {
+                "@id": "https://idevmight29k.vercel.app/#organization"
+            },
+            "isPartOf": {
+                "@id": "https://idevmight29kblog.vercel.app/#website"
+            }
+        }
+    ]
+}
+  </script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-emerald-500/20 selection:text-emerald-900 dark:selection:text-emerald-200">
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+<header class="sticky top-0 z-50 border-b border-slate-200/80 dark:border-slate-800/80 bg-[#FAFBF9]/85 dark:bg-[#080D18]/85 backdrop-blur-md">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <!-- Brand Lockup -->
+    <a href="https://idevmight29k.vercel.app" class="group flex items-center gap-3 min-w-0">
+      <img src="../../assets/logo.svg" alt="iDevMight29K emblem" width="34" height="34" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg shadow-xs transition-transform duration-200 group-hover:scale-105" />
+      <div class="leading-tight truncate">
+        <div class="flex items-center gap-2">
+          <span class="font-display font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">iDevMight29K</span>
+          <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono-label font-semibold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/70 dark:text-emerald-300 dark:border-emerald-800/80">MPAS</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-1">
+                      <a href="../../"
+                      class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-950 hover:bg-slate-900/5 dark:text-slate-300 dark:hover:text-white dark:hover:bg-white/5 transition-colors">
+          ← All Articles                  </a>
+                      <a href="https://idevmight29k.vercel.app"
+           target="_blank" rel="noopener"           class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-950 hover:bg-slate-900/5 dark:text-slate-300 dark:hover:text-white dark:hover:bg-white/5 transition-colors">
+          Official Hub                      <svg class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>                  </a>
+                      <a href="https://siya.vercel.app"
+           target="_blank" rel="noopener"           class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-950 hover:bg-slate-900/5 dark:text-slate-300 dark:hover:text-white dark:hover:bg-white/5 transition-colors">
+          Siya Portfolio                      <svg class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>                  </a>
+          </nav>
+
+    <!-- Right Controls: Theme Toggle + CTA + Mobile Hamburger -->
+    <div class="flex items-center gap-2">
+      <button type="button" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false"
+              class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-emerald-400 dark:hover:border-emerald-500 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors cursor-pointer">
+        <span data-icon-sun class="hidden"><svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg></span>
+        <span data-icon-moon><svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/></svg></span>
+      </button>
+
+      
+      <button type="button" data-mobile-nav-toggle aria-label="Open menu" aria-expanded="false"
+              class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 cursor-pointer">
+        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Drawer -->
+  <div id="mobileNavPanel" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0B1220]">
+    <div class="max-w-6xl mx-auto px-5 py-3 flex flex-col gap-1">
+                      <a href="../../"            class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800/70">
+          <span>← All Articles</span>
+                  </a>
+                      <a href="https://idevmight29k.vercel.app" target="_blank" rel="noopener"           class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800/70">
+          <span>Official Hub</span>
+          <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>        </a>
+                      <a href="https://siya.vercel.app" target="_blank" rel="noopener"           class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800/70">
+          <span>Siya Portfolio</span>
+          <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>        </a>
+          </div>
+  </div>
+</header>
+
+
+<main id="top" class="flex-1">
+  <article class="max-w-3xl mx-auto px-5 sm:px-6 pt-12 pb-18 sm:pt-16 sm:pb-24">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 font-mono-label text-xs text-slate-500 dark:text-slate-400">
+      <a href="../../" class="hover:text-emerald-700 dark:hover:text-emerald-400">iDevMight29K Blog</a>
+      <span>/</span>
+      <span class="text-emerald-700 dark:text-emerald-400">AI &amp; Product</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="pb-8 border-b border-slate-200 dark:border-slate-800">
+      <div class="flex flex-wrap items-center gap-2.5 text-xs mb-4">
+        <span class="px-2.5 py-1 rounded-full font-mono-label text-[10.5px] font-semibold bg-amber-50 text-amber-800 border border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800/70">
+          AI &amp; Product        </span>
+        <time datetime="2026-12-09" class="font-mono-label text-slate-500 dark:text-slate-400">2026-12-09</time>
+        <span class="text-slate-300 dark:text-slate-700">•</span>
+        <span class="font-mono-label text-slate-500 dark:text-slate-400">4 min read</span>
+      </div>
+
+      <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.65rem] tracking-tight text-slate-950 dark:text-white leading-[1.12]">
+        From Hackathon Sprint to Scalable Local Infrastructure      </h1>
+      <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+        How product discipline, user feedback, and lightweight architecture turn 48-hour prototypes into tools communities rely on and pay for.      </p>
+
+      <!-- Author Byline -->
+      <div class="mt-6 flex items-center justify-between flex-wrap gap-4">
+        <a href="https://siya.vercel.app" target="_blank" rel="noopener" class="group inline-flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-600 to-teal-600 text-white font-display font-bold text-sm flex items-center justify-center">
+            SK          </div>
+          <div>
+            <div class="text-sm font-semibold text-slate-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400">
+              Siyabonga P. Khumalo            </div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">
+              Product Manager at iDevMight29K · View Portfolio ↗
+            </div>
+          </div>
+        </a>
+      </div>
+    </header>
+
+    <!-- Article Body -->
+    <div class="mt-9 space-y-5">
+      <p class="text-base sm:text-[17px] text-slate-700 dark:text-slate-300 leading-8">Hackathons are extraordinary catalysts. Under a 48-hour clock, teams drop perfectionism, rally around one urgent problem, and prove what is possible. Yet there is a hard truth every builder eventually confronts: <strong class="font-semibold text-slate-950 dark:text-white">a winning demo is only Day Zero of a real product.</strong></p>
+<p class="text-base sm:text-[17px] text-slate-700 dark:text-slate-300 leading-8">At <strong class="font-semibold text-slate-950 dark:text-white">iDevMight29K</strong>, one of our core missions under <strong class="font-semibold text-slate-950 dark:text-white">MPAS</strong> is bridging that exact gap — scaling hackathon breakthroughs into dependable, revenue-sustaining infrastructure.</p>
+<h2 class="font-display font-bold text-2xl sm:text-[1.65rem] text-slate-950 dark:text-white pt-6 tracking-tight">The 3 Walls That Stop Hackathon Prototypes</h2>
+<p class="text-base sm:text-[17px] text-slate-700 dark:text-slate-300 leading-8">Most promising student and community builds stall behind three predictable walls:</p>
+<ul class="space-y-2.5 pl-5 list-disc marker:text-emerald-600 dark:marker:text-emerald-400 text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+<li><strong class="font-semibold text-slate-950 dark:text-white">The Usability Wall:</strong> A tool that works for its creator on localhost often breaks when a real shopkeeper, student, or consumer tries it on an entry-level phone over mobile data.</li>
+<li><strong class="font-semibold text-slate-950 dark:text-white">The Trust &amp; Distribution Wall:</strong> Without clear documentation, a snappy public web presence, and transparent leadership, potential sponsors and users have no way to discover or trust the solution.</li>
+<li><strong class="font-semibold text-slate-950 dark:text-white">The Sustainability Wall:</strong> Community impact still needs economic fuel. If a product never defines how it creates measurable value — for businesses, institutions, or paying subscribers — maintenance stops the moment exams begin.</li>
+</ul>
+<h2 class="font-display font-bold text-2xl sm:text-[1.65rem] text-slate-950 dark:text-white pt-6 tracking-tight">How We Approach Product Discipline at iDevMight29K</h2>
+<p class="text-base sm:text-[17px] text-slate-700 dark:text-slate-300 leading-8">Whether we are shaping <strong class="font-semibold text-slate-950 dark:text-white">ZimKnows</strong> for local knowledge discovery, <strong class="font-semibold text-slate-950 dark:text-white">EXORNET</strong> for AI product authenticity, or <strong class="font-semibold text-slate-950 dark:text-white">mBoard</strong> for collaborative sprint management, we apply the same lean playbook:</p>
+<ul class="space-y-2.5 pl-5 list-disc marker:text-emerald-600 dark:marker:text-emerald-400 text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+<li><strong class="font-semibold text-slate-950 dark:text-white">Solve one painful local problem sharply</strong> before adding ten extra features.</li>
+<li><strong class="font-semibold text-slate-950 dark:text-white">Ship lightweight, fast experiences</strong> that respect users&#039; bandwidth and time.</li>
+<li><strong class="font-semibold text-slate-950 dark:text-white">Measure real adoption</strong> and publish transparent progress logs so partners, hackathon judges, and communities can watch each system mature.</li>
+</ul>
+<blockquote class="border-l-4 border-emerald-500 pl-5 py-1 my-2 italic text-slate-700 dark:text-slate-300 bg-emerald-50/50 dark:bg-emerald-950/30 rounded-r-xl">Great community innovation should not have to choose between serving people and building real economic value — done right, each fuels the other.</blockquote>
+<p class="text-base sm:text-[17px] text-slate-700 dark:text-slate-300 leading-8">As <strong class="font-semibold text-slate-950 dark:text-white">iDevMight29K</strong> grows, we will keep sharing open product breakdowns right here so more African builders can move confidently from prototype to production.</p>
+    </div>
+
+    <!-- Author Attribution Card -->
+    <aside class="mt-12 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+      <div class="space-y-1.5">
+        <div class="font-mono-label text-[11px] uppercase tracking-wider text-emerald-700 dark:text-emerald-400">About the Author</div>
+        <div class="font-display font-bold text-lg text-slate-950 dark:text-white">Siyabonga P. Khumalo — Product Manager</div>
+        <p class="text-sm text-slate-600 dark:text-slate-400 max-w-xl">Shapes product roadmaps, user experience, and commercialization strategy at iDevMight29K under MPAS — translating community pain points into sustainable digital products that earn recognition and scale.</p>
+      </div>
+      <a href="https://siya.vercel.app" target="_blank" rel="noopener"
+         class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-950 text-white hover:bg-emerald-700 dark:bg-emerald-600 dark:hover:bg-emerald-500 shrink-0 transition-colors">
+        <span>Visit Portfolio</span>
+        <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>      </a>
+    </aside>
+
+    <!-- More Dispatches -->
+    <section class="mt-14 pt-10 border-t border-slate-200 dark:border-slate-800">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="font-display font-bold text-xl text-slate-950 dark:text-white">More from iDevMight29K Blog</h2>
+        <a href="../../" class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">All articles →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <a href="../why-we-built-idevmight29k/"
+             class="card-lift group rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-emerald-400 p-5 block">
+            <div class="font-mono-label text-[10.5px] text-amber-700 dark:text-amber-400 mb-1.5">Tech for All · 4 min read</div>
+            <div class="font-display font-bold text-base text-slate-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 leading-snug">
+              Why We Built iDevMight29K: Leaving a Permanent Digital Trail            </div>
+          </a>
+                            <a href="../cyber-etiquette-and-digital-awareness/"
+             class="card-lift group rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-emerald-400 p-5 block">
+            <div class="font-mono-label text-[10.5px] text-amber-700 dark:text-amber-400 mb-1.5">Cyber Etiquette · 5 min read</div>
+            <div class="font-display font-bold text-base text-slate-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 leading-snug">
+              Cyber Etiquette &amp; Digital Awareness for Zimbabwe&#039;s Next Generation            </div>
+          </a>
+                        </div>
+    </section>
+  </article>
+</main>
+
+<footer class="mt-auto border-t border-slate-200 dark:border-slate-800/90 bg-white dark:bg-[#0A101E]">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 py-12 sm:py-14">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-200/80 dark:border-slate-800/80">
+      <!-- Brand Summary -->
+      <div class="md:col-span-5 space-y-4">
+        <div class="flex items-center gap-3">
+          <img src="../../assets/logo.svg" alt="iDevMight29K emblem" width="36" height="36" class="w-9 h-9 rounded-lg" />
+          <div>
+            <div class="font-display font-bold text-lg text-slate-900 dark:text-white leading-none">iDevMight29K</div>
+            <div class="font-mono-label text-[11px] text-emerald-700 dark:text-emerald-400 mt-1">INNOVATION FOUNDATION · UNDER MPAS</div>
+          </div>
+        </div>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-md">
+          Architecting resilient digital systems for the local context and beyond — scaling revenue infrastructure, championing cyber etiquette, and proving that <strong class="text-slate-800 dark:text-slate-200 font-semibold">Knowledge is Power</strong>.
+        </p>
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <a href="mailto:hello@idevmight29k.org"
+             class="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-emerald-500 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+            <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>            <span>hello@idevmight29k.org</span>
+          </a>
+          <span class="text-xs font-mono-label text-slate-500 dark:text-slate-500">Bulawayo, Zimbabwe</span>
+        </div>
+      </div>
+
+      <!-- Ecosystem Properties (Bidirectional Google Crawl Graph!) -->
+      <div class="md:col-span-4 space-y-3">
+        <h3 class="font-mono-label text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">iDevMight29K Ecosystem</h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="https://idevmight29k.vercel.app"                class="inline-flex items-center gap-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors ">
+              <span>iDevMight29K Official Hub</span>
+              <svg class="w-3.5 h-3.5 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+          </li>
+          <li>
+            <a href="https://idevmight29kblog.vercel.app" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors">
+              <span>iDevMight29K Official Blog</span>
+              <svg class="w-3.5 h-3.5 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+          </li>
+                      <li>
+              <a href="https://mphathisi.vercel.app" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors">
+                <span>Mphathisi Ndlovu <span class="text-slate-400 dark:text-slate-500">— Team Lead</span></span>
+                <svg class="w-3.5 h-3.5 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>              </a>
+            </li>
+                      <li>
+              <a href="https://siya.vercel.app" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors">
+                <span>Siyabonga P. Khumalo <span class="text-slate-400 dark:text-slate-500">— Product Manager</span></span>
+                <svg class="w-3.5 h-3.5 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>              </a>
+            </li>
+                      <li>
+              <a href="https://vongai.vercel.app" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-1.5 text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors">
+                <span>Vongai Mukwakwambi <span class="text-slate-400 dark:text-slate-500">— Research Lead</span></span>
+                <svg class="w-3.5 h-3.5 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>              </a>
+            </li>
+                  </ul>
+      </div>
+
+      <!-- Social Profiles (@idevmight29k) -->
+      <div class="md:col-span-3 space-y-3">
+        <h3 class="font-mono-label text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Follow @idevmight29k</h3>
+        <div class="flex flex-wrap gap-2">
+                      <a href="https://www.linkedin.com/in/idevmight29k" target="_blank" rel="me noopener noreferrer"
+               class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-transparent hover:border-emerald-200 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors">
+              <span>LinkedIn</span>
+              <svg class="w-3 h-3 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+                      <a href="https://x.com/idevmight29k" target="_blank" rel="me noopener noreferrer"
+               class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-transparent hover:border-emerald-200 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors">
+              <span>X / Twitter</span>
+              <svg class="w-3 h-3 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+                      <a href="https://www.tiktok.com/@idevmight29k" target="_blank" rel="me noopener noreferrer"
+               class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-transparent hover:border-emerald-200 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors">
+              <span>TikTok</span>
+              <svg class="w-3 h-3 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+                      <a href="https://www.instagram.com/idevmight29k" target="_blank" rel="me noopener noreferrer"
+               class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-transparent hover:border-emerald-200 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors">
+              <span>Instagram</span>
+              <svg class="w-3 h-3 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+                      <a href="https://www.facebook.com/idevmight29k" target="_blank" rel="me noopener noreferrer"
+               class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-transparent hover:border-emerald-200 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors">
+              <span>Facebook</span>
+              <svg class="w-3 h-3 opacity-60" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>            </a>
+                  </div>
+        <p class="text-xs text-slate-500 dark:text-slate-500 pt-2">
+          Tech for All · Knowledge is Power
+        </p>
+      </div>
+    </div>
+
+    <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-500">
+      <p>&copy; 2026 iDevMight29K Foundation (under MPAS). Built for impact.</p>
+      <p class="font-mono-label">Static Edge · Zero Bloat · Google Knowledge Graph Ready</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
+
