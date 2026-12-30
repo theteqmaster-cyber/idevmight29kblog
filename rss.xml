@@ -3,8 +3,32 @@
 <channel>
   <title>iDevMight29K Blog — AI, Security, Cyber Etiquette &amp; Tech for All</title>
   <link>https://idevmight29kblog.vercel.app/</link>
-  <description>Official journal of iDevMight29K: hackathon trails, AI engineering, networking, mobile apps, digital awareness, and cyber etiquette.</description>
+  <description>Official engineering journal of iDevMight29K under MPAS: Zwanane, Mphatic Gateway, local-first AI, networking, hackathon trails, and cyber etiquette.</description>
   <language>en</language>
+  <item>
+    <title>Building Zwanane: A Local-First Academic &amp; Focus OS for Real Constraints</title>
+    <link>https://idevmight29kblog.vercel.app/posts/building-zwanane-local-first-study-os/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/building-zwanane-local-first-study-os/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Systems Architecture</category>
+    <description>How we unified structured Markdown notes (Notak), a 200+ document course library (Ulwazi), a distraction-free Focus Room, Timio 48h analytics, and Qprint into one fast Flutter OS. — By Mphathisi Ndlovu</description>
+  </item>
+  <item>
+    <title>Mphatic Gateway: Engineering a Zero-Data Local Wi-Fi Ecosystem &amp; 7 Flutter Companion Apps</title>
+    <link>https://idevmight29kblog.vercel.app/posts/mphatic-gateway-zero-data-lan-ecosystem/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/mphatic-gateway-zero-data-lan-ecosystem/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Networking &amp; Local-First</category>
+    <description>Why we built a self-hosted Apache, PHP, Python, and Flutter LAN hub powering media streaming, file transfer, whiteboards, and offline exam drills without spending a single megabyte of mobile data. — By Mphathisi Ndlovu</description>
+  </item>
+  <item>
+    <title>Grounded Local AI: Why Course-Indexed JSON Beats Generic Chatbots</title>
+    <link>https://idevmight29kblog.vercel.app/posts/mcr-core-and-grounded-local-ai/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/mcr-core-and-grounded-local-ai/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Applied AI</category>
+    <description>Lessons from building Cannai mRead, iLearn Bridge, and MCR Core — keeping AI assistants honest, low-token, exam-aligned, and safely isolated from core production databases. — By Mphathisi Ndlovu</description>
+  </item>
   <item>
     <title>Why We Built iDevMight29K: Leaving a Permanent Digital Trail</title>
     <link>https://idevmight29kblog.vercel.app/posts/why-we-built-idevmight29k/</link>
