@@ -6,6 +6,22 @@
   <description>Official engineering journal of iDevMight29K under MPAS: Zwanane, Mphatic Gateway, local-first AI, networking, hackathon trails, and cyber etiquette.</description>
   <language>en</language>
   <item>
+    <title>Cutting Cellular Latency from 12,360 ms to 45 ms: Linux BBR &amp; TelOne Diagnostics</title>
+    <link>https://idevmight29kblog.vercel.app/posts/eliminating-cellular-bufferbloat-on-linux-mspeed/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/eliminating-cellular-bufferbloat-on-linux-mspeed/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Linux &amp; Networking</category>
+    <description>How diagnosing TCP cubic bufferbloat, ARP flux, and Wi-Fi power-save spikes turned a sluggish 4G LTE link into a crisp remote engineering uplink with MSpeed. — By Mphathisi Ndlovu</description>
+  </item>
+  <item>
+    <title>SoarT: Building a WebGL 3D Maritime Adventure &amp; Procedural Blender Pipeline</title>
+    <link>https://idevmight29kblog.vercel.app/posts/soart-webgl-and-blender-procedural-studio/</link>
+    <guid>https://idevmight29kblog.vercel.app/posts/soart-webgl-and-blender-procedural-studio/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <category>3D &amp; WebGL</category>
+    <description>Combining 13 deterministic Python Blender build scripts with a modular Three.js ocean, ship, cabin, and cinema engine that runs smoothly on everyday laptops. — By Mphathisi Ndlovu</description>
+  </item>
+  <item>
     <title>Building Zwanane: A Local-First Academic &amp; Focus OS for Real Constraints</title>
     <link>https://idevmight29kblog.vercel.app/posts/building-zwanane-local-first-study-os/</link>
     <guid>https://idevmight29kblog.vercel.app/posts/building-zwanane-local-first-study-os/</guid>
